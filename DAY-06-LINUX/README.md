@@ -35,8 +35,8 @@ ls
 ## 🎯 Learning Outcome
 Download Webpage Templates using Wget and list the downloaded file
 
-## Day 06 - Linux Learning Journey
-Operating System: Ubuntu Linux
-Virtualization: Oracle VM VirtualBox
+**Day:** Linux Learning Journey
+**Operating System:** Ubuntu Linux
+**Virtualization:** Oracle VM VirtualBox
 
 #Linux #Ubuntu #NanoEditor #LinuxCommands #DirectoryManagement #LinuxLearning
