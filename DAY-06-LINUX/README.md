@@ -35,7 +35,7 @@ ls
 ## 🎯 Learning Outcome
 Download Webpage Templates using Wget and list the downloaded file
 
-**Day 6:** Linux Learning Journey
+**Day:** 06
 
 **Operating System:** Ubuntu Linux
 
