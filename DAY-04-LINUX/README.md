@@ -55,7 +55,9 @@ sudo nano file2
 Successfully created a Linux directory, navigated into it, created files using Nano, and verified the file contents.
 
 **Day:** 04  
+
 **Operating System:** Ubuntu Linux  
+
 **Virtualization:** Oracle VM VirtualBox
 
 #Linux #Ubuntu #NanoEditor #LinuxCommands #DirectoryManagement #LinuxLearning
