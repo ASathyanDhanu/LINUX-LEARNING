@@ -1,15 +1,15 @@
 # Day 06 - Download Webpage Templates using Wget in Ubuntu
 
-## Objective
+## 📌 Learning Objective
 Learn how to download webpage templates from the internet using the `wget` command in Ubuntu Linux.
 
-## Environment
+## 🛠️ Environment
 - Operating System: Ubuntu Linux
 - Platform: Oracle VirtualBox
 - Tool: Wget
 - Utility: Unzip
 
-## Practical Steps
+## 🚀 Practical Steps
 
 ### Step 1: Install Wget
 ```bash
@@ -32,16 +32,5 @@ sudo wget https://templatemo.com/tm-629-nexus-system
 ls
 ```
 
-
-## Learning Outcomes
-- Learned to install and verify Wget.
-- Downloaded a webpage template using the Ubuntu terminal.
-- Extracted ZIP files using the unzip command.
-
-## Screenshots
-Add screenshots of:
-1. Wget installation and version.
-2. Website template download.
-3. ZIP file extraction.
-4. Downloaded website files.
-5. HTML page opened in browser.
+## 🎯 Learning Outcome
+Download Webpage Templates using Wget and list the downloaded file
