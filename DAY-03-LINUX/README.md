@@ -52,7 +52,9 @@ unzip -v
 Practiced Linux networking utilities and learned how to compress and extract files using ZIP and UNZIP commands.
 
 **Day:** 03
+
 **Platform:** Ubuntu Linux
+
 **Virtualization:** Oracle VM VirtualBox
 
 #Linux #Ubuntu #NetTools #ZIP #UNZIP #LinuxLearning #GitHub
