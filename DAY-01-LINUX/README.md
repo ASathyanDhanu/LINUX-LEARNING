@@ -40,7 +40,9 @@ Install Ubuntu Linux in a virtual machine using Oracle VM VirtualBox and prepare
 Successfully installed Ubuntu Linux inside Oracle VM VirtualBox and prepared my environment for hands-on Linux practice.
 
 **Day:** 01  
+
 **Platform:** Ubuntu Linux  
+
 **Virtualization:** Oracle VM VirtualBox
 
 #Linux #Ubuntu #VirtualBox #LinuxLearning #GitHub #ITLearning
