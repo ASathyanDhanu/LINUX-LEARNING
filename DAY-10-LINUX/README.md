@@ -114,4 +114,10 @@ Successfully practiced Ubuntu Linux firewall management using UFW by configuring
 
 ---
 
-⭐ **Day 10 Completed - Linux Learning Journey**
+**Day:** 10
+
+**Operating System:** Ubuntu Linux
+
+**Virtualization:** Oracle VM VirtualBox
+
+#Linux #Ubuntu #NanoEditor #LinuxCommands #DirectoryManagement #LinuxLearning
