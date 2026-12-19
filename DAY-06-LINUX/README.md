@@ -36,7 +36,9 @@ ls
 Download Webpage Templates using Wget and list the downloaded file
 
 **Day:** Linux Learning Journey
+
 **Operating System:** Ubuntu Linux
+
 **Virtualization:** Oracle VM VirtualBox
 
 #Linux #Ubuntu #NanoEditor #LinuxCommands #DirectoryManagement #LinuxLearning
