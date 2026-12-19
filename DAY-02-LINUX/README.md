@@ -33,7 +33,9 @@ sudo apt upgrade -y
 Successfully practiced Ubuntu Linux system maintenance and package management using terminal commands.
 
 **Day:** 02  
+
 **Platform:** Ubuntu Linux  
+
 **Virtualization:** Oracle VM VirtualBox
 
 #Linux #Ubuntu #VirtualBox #LinuxAdministration #APT #LinuxLearning
