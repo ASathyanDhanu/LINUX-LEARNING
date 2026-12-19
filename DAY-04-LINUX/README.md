@@ -11,7 +11,7 @@ Learn how to create directories, navigate between directories, and create and ed
 
 ## 🚀 Practical Implementation
 
-### Step 1: update package list
+### Step 1: Update package list
 ```bash
 sudo apt update -y
 sudo apt upgrade -y
