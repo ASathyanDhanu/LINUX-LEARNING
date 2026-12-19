@@ -55,7 +55,7 @@ sudo mkdir A
 sudo mkdir B
 sudo mkdir C
 sudo mkdir D
-ls -l
+ls
 ```
 
 ### 🔹 Step 5: Delete a Single Empty Directory
